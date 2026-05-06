@@ -1,0 +1,81 @@
+HTML
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul sesuai permintaan -->
+    <title>Tubagus Muhammad Rafi Umar</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* CSS Kustom untuk warna yang 'cakep' */
+        body {
+            /* Background gradient yang modern */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .btn-custom {
+            background: #764ba2;
+            color: white;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .btn-custom:hover {
+            background: #5a377d;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .login-title {
+            color: #4a4a4a;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h3 class="login-title">Login <br> <small style="font-size: 0.6em;">Tubagus Muhammad Rafi Umar</small></h3>
+        
+        <form>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="nama@email.com">
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" placeholder="Masukkan password">
+            </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="remember">
+                <label class="form-check-label" border-radius for="remember">Ingat saya</label>
+            </div>
+            <button type="submit" class="btn btn-custom w-100">Masuk</button>
+        </form>
+    </div>
+
+    <!-- Bootstrap JS (Opsional) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
